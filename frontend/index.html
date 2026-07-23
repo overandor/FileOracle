@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FileOracle Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>FileOracle</h1>
+      <p class="tagline">Upload a file or type a query – let the AI reason over your data.</p>
+      <div class="upload-area" id="upload-area">
+        <input type="file" id="file-input" hidden />
+        <button id="choose-file">Choose File</button>
+        <span id="file-name" class="file-name"></span>
+      </div>
+      <textarea id="query-input" placeholder="Or type a question..." rows="3"></textarea>
+      <button id="send-btn" class="send-btn">Ask FileOracle</button>
+    </section>
+    <section class="result" id="result-section" hidden>
+      <h2>Result</h2>
+      <pre id="result-output"></pre>
+    </section>
+  </main>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
