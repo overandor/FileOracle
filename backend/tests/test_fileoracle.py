@@ -11,7 +11,11 @@ def test_health():
 def test_query():
     response = client.post("/query", json={"query": "test query"})
     assert response.status_code == 200
-    assert "Echo: test query" in response.json()["response"]
+    data = response.json()
+    assert "answer" in data
+    assert "appraisal" in data
+    assert data["appraisal"]["receipt"]["verified"] is True
+
 
 def test_graph():
     response = client.get("/graph")

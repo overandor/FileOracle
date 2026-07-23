@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+backend/__init__.py
+backend/cli.py
+backend/fileoracle.py
+backend/graph.py
+backend/main.py
+backend/tests/__init__.py
+backend/tests/test_fileoracle.py
+fileoracle.egg-info/PKG-INFO
+fileoracle.egg-info/SOURCES.txt
+fileoracle.egg-info/dependency_links.txt
+fileoracle.egg-info/entry_points.txt
+fileoracle.egg-info/requires.txt
+fileoracle.egg-info/top_level.txt
